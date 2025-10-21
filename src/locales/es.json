@@ -1,0 +1,232 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "book": "Reservar Cita"
+  },
+  "contact": {
+    "subtitle": "Ponte en contacto con nuestro equipo para citas o consultas",
+    "phone": {
+      "title": "Llámanos",
+      "clinic": "Clínica",
+      "call": "Llamar Ahora",
+      "whatsapp": "Mensaje por WhatsApp"
+    },
+    "email": {
+      "title": "Envíanos un Email",
+      "send": "Enviar Email"
+    },
+    "hours": {
+      "title": "Horario de Atención",
+      "weekdays": "Lunes - Viernes",
+      "saturday": "Sábado",
+      "sunday": "Domingo",
+      "closed": "Cerrado"
+    },
+    "location": {
+      "title": "Nuestra Ubicación",
+      "directions": "Cómo Llegar"
+    },
+    "cta": {
+      "title": "¿Tienes Preguntas?",
+      "description": "Si tienes alguna pregunta sobre nuestros servicios o deseas programar una cita, completa el formulario a continuación o contáctanos directamente."
+    }
+  },
+  "hero": {
+    "title": "Tu Sonrisa, Nuestra Pasión",
+    "subtitle": "Cuidado dental experto con tecnología de vanguardia",
+    "cta": "Reservar una Cita"
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Atención dental integral para toda la familia",
+    "implants": {
+      "title": "Implantes Dentales",
+      "description": "Solución permanente para dientes perdidos con implantes de titanio que lucen y funcionan como dientes naturales.",
+      "details": [
+        "Integración de poste de titanio con el hueso maxilar",
+        "Restauración de corona de aspecto natural",
+        "Mejora en la capacidad de masticar y hablar",
+        "Previene la pérdida ósea y mantiene la estructura facial",
+        "Alta tasa de éxito y durabilidad"
+      ]
+    },
+    "braces": {
+      "title": "Ortodoncia y Brackets",
+      "description": "Corrección de dientes desalineados con brackets tradicionales o alineadores transparentes para una sonrisa más recta.",
+      "details": [
+        "Brackets metálicos tradicionales",
+        "Brackets cerámicos (del color del diente)",
+        "Planes de tratamiento personalizados",
+        "Tratamiento para todas las edades",
+        "Corrige espaciamiento, apiñamiento y problemas de mordida"
+      ]
+    },
+    "invisalign": {
+      "title": "Tratamiento Invisalign",
+      "description": "Tecnología avanzada de alineadores transparentes para un tratamiento de ortodoncia prácticamente invisible que se adapta a tu estilo de vida.",
+      "details": [
+        "Alineadores transparentes personalizados",
+        "Removibles para comer y limpiar",
+        "Tratamiento prácticamente invisible",
+        "Planificación digital del tratamiento",
+        "Resultados más rápidos que los brackets tradicionales"
+      ]
+    },
+    "aesthetic": {
+      "title": "Odontología Estética",
+      "description": "Mejora tu sonrisa con carillas, blanqueamiento dental y procedimientos cosméticos para un aspecto perfecto.",
+      "details": [
+        "Blanqueamiento dental profesional",
+        "Carillas de porcelana",
+        "Restauración con composite",
+        "Transformación de sonrisa",
+        "Contorneado de encías"
+      ]
+    },
+    "restoration": {
+      "title": "Restauración Dental",
+      "description": "Restaura dientes dañados con coronas, puentes y empastes utilizando materiales de alta calidad.",
+      "details": [
+        "Empastes del color del diente",
+        "Coronas y puentes dentales",
+        "Incrustaciones y onlays",
+        "Dentaduras (completas y parciales)",
+        "Materiales duraderos de larga duración"
+      ]
+    },
+    "cleaning": {
+      "title": "Limpieza Profesional",
+      "description": "Limpieza regular y cuidado preventivo para mantener la salud bucal y prevenir caries.",
+      "details": [
+        "Limpiezas dentales rutinarias",
+        "Limpieza profunda (raspado y alisado radicular)",
+        "Eliminación de placa y sarro",
+        "Instrucción de higiene oral",
+        "Prevención de caries"
+      ]
+    },
+    "emergency": {
+      "title": "Atención Dental de Emergencia",
+      "description": "Atención inmediata para emergencias dentales y alivio del dolor.",
+      "details": [
+        "Citas de emergencia el mismo día",
+        "Tratamiento para el dolor dental",
+        "Reparación de dientes agrietados o rotos",
+        "Reemplazo de empastes o coronas perdidas",
+        "Manejo de traumas y lesiones"
+      ]
+    },
+    "viewAll": "Ver Todos los Servicios"
+  },
+  "about": {
+    "title": "Sobre Nuestra Clínica",
+    "subtitle": "Brindando excelente atención dental desde 2005",
+    "description": "En Clínica Dental Bahía, estamos comprometidos a brindar la más alta calidad de atención dental en un ambiente cómodo y acogedor. Nuestro experimentado equipo de profesionales dentales utiliza la última tecnología y técnicas para garantizar que reciba el mejor tratamiento posible.",
+    "mission": {
+      "title": "Nuestra Misión",
+      "description": "Mejorar la salud bucal de nuestros pacientes a través de atención personalizada, educación y medidas preventivas."
+    },
+    "team": {
+      "title": "Conoce a Tu Dentista",
+      "description": "Nuestro equipo de profesionales dentales experimentados está dedicado a brindarle la mejor atención posible.",
+      "members": {
+        "dentist": {
+          "name": "Dra. Zani Solorio Salgado",
+          "role": "Dentista Principal",
+          "bio": "La Dra. Zani Solorio Salgado se especializa en odontología cosmética con más de 15 años de experiencia, asegurando hermosas sonrisas para todos los pacientes."
+        },
+        "hygienist1": {
+          "name": "David Montoya Mora",
+          "role": "Higienista Dental",
+          "bio": "David proporciona limpieza integral y cuidado preventivo para cada paciente, combinando precisión con un enfoque suave y atención minuciosa a sus necesidades."
+        },
+        "hygienist2": {
+          "name": "Nerea Velez Coy",
+          "role": "Higienista Dental",
+          "bio": "Nerea asegura que cada paciente reciba una limpieza minuciosa y cuidado preventivo, con un toque suave y atención al detalle."
+        }
+      }
+    },
+    "values": [
+      "Excelencia en atención dental",
+      "Comodidad y satisfacción del paciente",
+      "Educación y mejora continua",
+      "Participación comunitaria"
+    ],
+    "stats": {
+      "experience": {
+        "value": "20+",
+        "label": "Años de Experiencia"
+      },
+      "patients": {
+        "value": "15k+",
+        "label": "Pacientes Felices"
+      },
+      "experts": {
+        "value": "3",
+        "label": "Expertos Dentales"
+      },
+      "rooms": {
+        "value": "1",
+        "label": "Sala de Tratamiento"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Lo Que Dicen Nuestros Pacientes",
+    "items": [
+      {
+        "text": "La mejor experiencia dental que he tenido. El personal es amable y los dentistas son extremadamente hábiles y gentiles.",
+        "author": "María García"
+      },
+      {
+        "text": "Tenía miedo a los dentistas antes de venir aquí. ¡Ahora realmente espero con ansias mis citas!",
+        "author": "Juan Pérez"
+      },
+      {
+        "text": "Equipo de vanguardia y un equipo atento. Muy recomendable para todas las necesidades dentales.",
+        "author": "Sofía Rodríguez"
+      }
+    ]
+  },
+  "appointment": {
+    "title": "Reservar una Cita",
+    "subtitle": "Programe su visita con nuestros especialistas dentales",
+    "form": {
+      "name": "Nombre Completo",
+      "email": "Correo Electrónico",
+      "phone": "Número de Teléfono",
+      "date": "Fecha Preferida",
+      "time": "Hora Preferida",
+      "service": "Tipo de Servicio",
+      "message": "Información Adicional",
+      "submit": "Enviar Solicitud",
+      "success": "¡Su solicitud de cita ha sido enviada con éxito!",
+      "error": "Hubo un error al enviar su solicitud. Por favor, inténtelo de nuevo."
+    }
+  },
+  "footer": {
+    "hours": {
+      "title": "Horario de Atención",
+      "weekdays": "Lunes - Viernes: 9:00 - 14:00, 16:00 - 20:00",
+      "saturday": "Sábado: Cerrado",
+      "sunday": "Domingo: Cerrado"
+    },
+    "contact": {
+      "title": "Información de Contacto",
+      "address": "Av, Dr Meca, 34 Discovery Building, 1-1a, Puerto de Mazarrón, Murcia, 30860",
+      "phone": "Clínica: 968 59 50 16 | WhatsApp: +34 692248724",
+      "email": "clinicdentalbahia@gmail.com"
+    },
+    "social": {
+      "title": "Síguenos",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    },
+    "copyright": "© 2025 Clínica Dental Bahía. Todos los derechos reservados."
+  }
+}

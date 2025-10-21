@@ -1,0 +1,204 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "about": "À Propos",
+    "contact": "Contact",
+    "book": "Prendre Rendez-vous"
+  },
+  "hero": {
+    "title": "Votre Sourire, Notre Passion",
+    "subtitle": "Soins dentaires experts avec technologie de pointe",
+    "cta": "Prendre Rendez-vous"
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Soins dentaires complets pour toute la famille",
+    "implants": {
+      "title": "Implants Dentaires",
+      "description": "Solution permanente pour les dents manquantes avec des implants en titane qui ressemblent et fonctionnent comme des dents naturelles.",
+      "details": [
+        "Intégration du pilier en titane avec l'os maxillaire",
+        "Restauration de couronne d'aspect naturel",
+        "Amélioration de la capacité à mâcher et à parler",
+        "Prévient la perte osseuse et maintient la structure faciale",
+        "Taux de réussite élevé et durabilité"
+      ]
+    },
+    "braces": {
+      "title": "Appareils Dentaires & Orthodontie",
+      "description": "Correction des dents mal alignées avec des appareils traditionnels ou des aligneurs transparents pour un sourire plus droit.",
+      "details": [
+        "Appareils métalliques traditionnels",
+        "Appareils céramiques (couleur des dents)",
+        "Plans de traitement personnalisés",
+        "Traitement pour tous les âges",
+        "Corrige l'espacement, l'encombrement et les problèmes d'occlusion"
+      ]
+    },
+    "invisalign": {
+      "title": "Traitement Invisalign",
+      "description": "Technologie avancée d'aligneurs transparents pour un traitement orthodontique pratiquement invisible qui s'adapte à votre style de vie.",
+      "details": [
+        "Aligneurs transparents sur mesure",
+        "Amovibles pour manger et nettoyer",
+        "Traitement pratiquement invisible",
+        "Planification numérique du traitement",
+        "Résultats plus rapides que les appareils traditionnels"
+      ]
+    },
+    "aesthetic": {
+      "title": "Dentisterie Esthétique",
+      "description": "Améliorez votre sourire avec des facettes, le blanchiment des dents et des procédures cosmétiques pour un look parfait.",
+      "details": [
+        "Blanchiment professionnel des dents",
+        "Facettes en porcelaine",
+        "Restauration composite",
+        "Transformation du sourire",
+        "Remodelage des gencives"
+      ]
+    },
+    "restoration": {
+      "title": "Restauration Dentaire",
+      "description": "Restaurez les dents endommagées avec des couronnes, des bridges et des obturations en utilisant des matériaux de haute qualité.",
+      "details": [
+        "Obturations de la couleur des dents",
+        "Couronnes et bridges dentaires",
+        "Inlays et onlays",
+        "Prothèses dentaires (complètes et partielles)",
+        "Matériaux durables à long terme"
+      ]
+    },
+    "cleaning": {
+      "title": "Nettoyage Professionnel",
+      "description": "Nettoyage régulier et soins préventifs pour maintenir la santé bucco-dentaire et prévenir les caries.",
+      "details": [
+        "Nettoyages dentaires de routine",
+        "Nettoyage en profondeur (détartrage et surfaçage radiculaire)",
+        "Élimination de la plaque et du tartre",
+        "Instructions d'hygiène bucco-dentaire",
+        "Prévention des caries"
+      ]
+    },
+    "emergency": {
+      "title": "Soins Dentaires d'Urgence",
+      "description": "Attention immédiate pour les urgences dentaires et soulagement de la douleur.",
+      "details": [
+        "Rendez-vous d'urgence le jour même",
+        "Traitement de la douleur dentaire",
+        "Réparation des dents fissurées ou cassées",
+        "Remplacement des obturations ou couronnes perdues",
+        "Gestion des traumatismes et des blessures"
+      ]
+    },
+    "viewAll": "Voir Tous les Services"
+  },
+  "about": {
+    "title": "À Propos de Notre Clinique",
+    "subtitle": "Fourniture de soins dentaires excellents depuis 2005",
+    "description": "À la Clinique Dentaire Bahia, nous nous engageons à fournir des soins dentaires de la plus haute qualité dans un environnement confortable et accueillant. Notre équipe expérimentée de professionnels dentaires utilise les dernières technologies et techniques pour vous assurer de recevoir le meilleur traitement possible.",
+    "mission": {
+      "title": "Notre Mission",
+      "description": "Améliorer la santé bucco-dentaire de nos patients grâce à des soins personnalisés, à l'éducation et à des mesures préventives."
+    },
+    "team": {
+      "title": "Rencontrez Votre Dentiste",
+      "description": "Notre équipe de professionnels dentaires expérimentés se consacre à vous fournir les meilleurs soins possibles.",
+      "members": {
+        "dentist": {
+          "name": "Dra. Zani Solorio Salgado",
+          "role": "Dentiste Principal",
+          "bio": "Dra. Zani Solorio Salgado se spécialise en dentisterie cosmétique avec plus de 15 ans d'expérience, assurant de beaux sourires pour tous les patients."
+        },
+        "hygienist1": {
+          "name": "David Montoya Mora",
+          "role": "Hygiéniste Dentaire",
+          "bio": "David fournit un nettoyage complet et des soins préventifs pour chaque patient, combinant précision avec une approche douce et une attention particulière à leurs besoins."
+        },
+        "hygienist2": {
+          "name": "Nerea Velez Coy",
+          "role": "Hygiéniste Dentaire",
+          "bio": "Nerea s'assure que chaque patient reçoit un nettoyage minutieux et des soins préventifs, avec une touche douce et une attention aux détails."
+        }
+      }
+    },
+    "values": [
+      "Excellence en soins dentaires",
+      "Confort et satisfaction du patient",
+      "Éducation et amélioration continues",
+      "Implication communautaire"
+    ],
+    "stats": {
+      "experience": {
+        "value": "20+",
+        "label": "Années d'Expérience"
+      },
+      "patients": {
+        "value": "15k+",
+        "label": "Patients Satisfaits"
+      },
+      "experts": {
+        "value": "3",
+        "label": "Experts Dentaires"
+      },
+      "rooms": {
+        "value": "1",
+        "label": "Salle de Traitement"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Ce Que Disent Nos Patients",
+    "items": [
+      {
+        "text": "La meilleure expérience dentaire que j'ai jamais eue. Le personnel est sympathique et les dentistes sont extrêmement compétents et doux.",
+        "author": "Marie Durand"
+      },
+      {
+        "text": "J'avais peur des dentistes avant de venir ici. Maintenant, j'attends avec impatience mes rendez-vous!",
+        "author": "Jean Dupont"
+      },
+      {
+        "text": "Équipement de pointe et équipe attentionnée. Hautement recommandé pour tous les besoins dentaires.",
+        "author": "Sophie Martin"
+      }
+    ]
+  },
+  "appointment": {
+    "title": "Prendre Rendez-vous",
+    "subtitle": "Planifiez votre visite avec nos spécialistes dentaires",
+    "form": {
+      "name": "Nom Complet",
+      "email": "Adresse Email",
+      "phone": "Numéro de Téléphone",
+      "date": "Date Préférée",
+      "time": "Heure Préférée",
+      "service": "Type de Service",
+      "message": "Informations Supplémentaires",
+      "submit": "Soumettre la Demande",
+      "success": "Votre demande de rendez-vous a été envoyée avec succès!",
+      "error": "Une erreur s'est produite lors de l'envoi de votre demande. Veuillez réessayer."
+    }
+  },
+  "footer": {
+    "hours": {
+      "title": "Heures d'Ouverture",
+      "weekdays": "Lundi - Vendredi: 9h00 - 14h00, 16h00 - 20h00",
+      "saturday": "Samedi: Fermé",
+      "sunday": "Dimanche: Fermé"
+    },
+    "contact": {
+      "title": "Informations de Contact",
+      "address": "Av, Dr Meca, 34 Discovery Building, 1-1a, Puerto de Mazarrón, Murcia, 30860",
+      "phone": "Clinique: 968 59 50 16 | WhatsApp: +34 692248724",
+      "email": "clinicdentalbahia@gmail.com"
+    },
+    "social": {
+      "title": "Suivez-nous",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    },
+    "copyright": "© 2025 Clinique Dentaire Bahia. Tous droits réservés."
+  }
+}

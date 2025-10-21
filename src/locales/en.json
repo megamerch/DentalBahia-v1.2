@@ -1,0 +1,232 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "book": "Book Appointment"
+  },
+  "contact": {
+    "subtitle": "Get in touch with our team for appointments or inquiries",
+    "phone": {
+      "title": "Call Us",
+      "clinic": "Clinic Office",
+      "call": "Call Now",
+      "whatsapp": "Message on WhatsApp"
+    },
+    "email": {
+      "title": "Email Us",
+      "send": "Send Email"
+    },
+    "hours": {
+      "title": "Opening Hours",
+      "weekdays": "Monday - Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "closed": "Closed"
+    },
+    "location": {
+      "title": "Our Location",
+      "directions": "Get Directions"
+    },
+    "cta": {
+      "title": "Have Questions?",
+      "description": "If you have any questions about our services or would like to schedule an appointment, please fill out the form below or contact us directly."
+    }
+  },
+  "hero": {
+    "title": "Your Smile, Our Passion",
+    "subtitle": "Expert dental care with cutting-edge technology",
+    "cta": "Book an Appointment"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive dental care for the whole family",
+    "implants": {
+      "title": "Dental Implants",
+      "description": "Permanent solution for missing teeth with titanium implants that look and function like natural teeth.",
+      "details": [
+        "Titanium post integration with jawbone",
+        "Natural-looking crown restoration",
+        "Improved chewing and speaking ability",
+        "Prevents bone loss and maintains facial structure",
+        "High success rate and durability"
+      ]
+    },
+    "braces": {
+      "title": "Braces & Orthodontics",
+      "description": "Correct misaligned teeth with traditional braces or clear aligners for a straighter smile.",
+      "details": [
+        "Traditional metal braces",
+        "Ceramic (tooth-colored) braces",
+        "Customized treatment plans",
+        "Treatment for all ages",
+        "Corrects spacing, crowding, and bite issues"
+      ]
+    },
+    "invisalign": {
+      "title": "Invisalign Treatment",
+      "description": "Advanced clear aligner technology for a virtually invisible orthodontic treatment that fits your lifestyle.",
+      "details": [
+        "Custom-made clear aligners",
+        "Removable for eating and cleaning",
+        "Virtually invisible treatment",
+        "Digital treatment planning",
+        "Faster results than traditional braces"
+      ]
+    },
+    "aesthetic": {
+      "title": "Aesthetic Dentistry",
+      "description": "Enhance your smile with veneers, teeth whitening, and cosmetic procedures for a perfect look.",
+      "details": [
+        "Professional teeth whitening",
+        "Porcelain veneers",
+        "Composite bonding",
+        "Smile makeovers",
+        "Gum contouring"
+      ]
+    },
+    "restoration": {
+      "title": "Dental Restoration",
+      "description": "Restore damaged teeth with crowns, bridges, and fillings using high-quality materials.",
+      "details": [
+        "Tooth-colored fillings",
+        "Dental crowns and bridges",
+        "Inlays and onlays",
+        "Dentures (full and partial)",
+        "Long-lasting, durable materials"
+      ]
+    },
+    "cleaning": {
+      "title": "Professional Cleaning",
+      "description": "Regular cleaning and preventive care to maintain oral health and prevent cavities.",
+      "details": [
+        "Routine dental cleanings",
+        "Deep cleaning (scaling and root planing)",
+        "Plaque and tartar removal",
+        "Oral hygiene instruction",
+        "Cavity prevention"
+      ]
+    },
+    "emergency": {
+      "title": "Emergency Dental Care",
+      "description": "Immediate attention for dental emergencies and pain relief.",
+      "details": [
+        "Same-day emergency appointments",
+        "Treatment for dental pain",
+        "Cracked or broken tooth repair",
+        "Lost filling or crown replacement",
+        "Trauma and injury management"
+      ]
+    },
+    "viewAll": "View All Services"
+  },
+  "about": {
+    "title": "About Our Clinic",
+    "subtitle": "Providing excellent dental care since 2005",
+    "description": "At Dental Clinic Bahia, we're committed to providing the highest quality dental care in a comfortable and welcoming environment. Our experienced team of dental professionals uses the latest technology and techniques to ensure you receive the best possible treatment.",
+    "mission": {
+      "title": "Our Mission",
+      "description": "To improve the oral health of our patients through personalized care, education, and preventive measures."
+    },
+    "team": {
+      "title": "Meet Your Dentist",
+      "description": "Our team of experienced dental professionals is dedicated to providing you with the best care possible.",
+      "members": {
+        "dentist": {
+          "name": "Dra. Zani Solorio Salgado",
+          "role": "Lead Dentist",
+          "bio": "Dra. Zani Solorio Salgado specializes in cosmetic dentistry with over 15 years of experience, ensuring beautiful smiles for all patients."
+        },
+        "hygienist1": {
+          "name": "David Montoya Mora",
+          "role": "Dental Hygienist",
+          "bio": "David provides comprehensive cleaning and preventive care for every patient, combining precision with a gentle approach and keen attention to their needs."
+        },
+        "hygienist2": {
+          "name": "Nerea Velez Coy",
+          "role": "Dental Hygienist",
+          "bio": "Nerea ensures every patient receives thorough cleaning and preventive care, with a gentle touch and attention to detail."
+        }
+      }
+    },
+    "values": [
+      "Excellence in dental care",
+      "Patient comfort and satisfaction",
+      "Continuous education and improvement",
+      "Community involvement"
+    ],
+    "stats": {
+      "experience": {
+        "value": "20+",
+        "label": "Years Experience"
+      },
+      "patients": {
+        "value": "15k+",
+        "label": "Happy Patients"
+      },
+      "experts": {
+        "value": "3",
+        "label": "Dental Experts"
+      },
+      "rooms": {
+        "value": "1",
+        "label": "Treatment Room"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Our Patients Say",
+    "items": [
+      {
+        "text": "The best dental experience I've ever had. The staff is friendly and the dentists are extremely skilled and gentle.",
+        "author": "Maria Garcia"
+      },
+      {
+        "text": "I was terrified of dentists before coming here. Now I actually look forward to my appointments!",
+        "author": "John Smith"
+      },
+      {
+        "text": "State-of-the-art equipment and a caring team. Highly recommend for all dental needs.",
+        "author": "Sophie Williams"
+      }
+    ]
+  },
+  "appointment": {
+    "title": "Book an Appointment",
+    "subtitle": "Schedule your visit with our dental specialists",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "date": "Preferred Date",
+      "time": "Preferred Time",
+      "service": "Service Type",
+      "message": "Additional Information",
+      "submit": "Submit Request",
+      "success": "Your appointment request has been sent successfully!",
+      "error": "There was an error sending your request. Please try again."
+    }
+  },
+  "footer": {
+    "hours": {
+      "title": "Opening Hours",
+      "weekdays": "Monday - Friday: 9:00 - 14:00, 16:00 - 20:00",
+      "saturday": "Saturday: Closed",
+      "sunday": "Sunday: Closed"
+    },
+    "contact": {
+      "title": "Contact Info",
+      "address": "Av, Dr Meca, 34 Discovery Building, 1-1a, Puerto de Mazarrón, Murcia, 30860",
+      "phone": "Clinic: 968 59 50 16 | WhatsApp: +34 692248724",
+      "email": "clinicdentalbahia@gmail.com"
+    },
+    "social": {
+      "title": "Follow Us",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    },
+    "copyright": "© 2025 Dental Clinic Bahia. All rights reserved."
+  }
+}

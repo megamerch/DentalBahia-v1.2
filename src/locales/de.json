@@ -1,0 +1,204 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "about": "Über Uns",
+    "contact": "Kontakt",
+    "book": "Termin Buchen"
+  },
+  "hero": {
+    "title": "Ihr Lächeln, Unsere Leidenschaft",
+    "subtitle": "Fachzahnärztliche Versorgung mit modernster Technologie",
+    "cta": "Termin Vereinbaren"
+  },
+  "services": {
+    "title": "Unsere Leistungen",
+    "subtitle": "Umfassende zahnärztliche Versorgung für die ganze Familie",
+    "implants": {
+      "title": "Zahnimplantate",
+      "description": "Dauerhafte Lösung für fehlende Zähne mit Titanimplantaten, die wie natürliche Zähne aussehen und funktionieren.",
+      "details": [
+        "Integration des Titanpfostens mit dem Kieferknochen",
+        "Natürlich aussehende Kronenrestauration",
+        "Verbesserte Kau- und Sprechfähigkeit",
+        "Verhindert Knochenverlust und erhält die Gesichtsstruktur",
+        "Hohe Erfolgsrate und Langlebigkeit"
+      ]
+    },
+    "braces": {
+      "title": "Zahnspangen & Kieferorthopädie",
+      "description": "Korrektur von Zahnfehlstellungen mit traditionellen Zahnspangen oder durchsichtigen Alignern für ein geraderes Lächeln.",
+      "details": [
+        "Traditionelle Metallspangen",
+        "Keramikspangen (zahnfarben)",
+        "Individuelle Behandlungspläne",
+        "Behandlung für alle Altersgruppen",
+        "Korrigiert Abstände, Engstände und Bissprobleme"
+      ]
+    },
+    "invisalign": {
+      "title": "Invisalign Behandlung",
+      "description": "Fortschrittliche durchsichtige Aligner-Technologie für eine nahezu unsichtbare kieferorthopädische Behandlung, die zu Ihrem Lebensstil passt.",
+      "details": [
+        "Maßgefertigte durchsichtige Aligner",
+        "Herausnehmbar zum Essen und Reinigen",
+        "Nahezu unsichtbare Behandlung",
+        "Digitale Behandlungsplanung",
+        "Schnellere Ergebnisse als traditionelle Zahnspangen"
+      ]
+    },
+    "aesthetic": {
+      "title": "Ästhetische Zahnheilkunde",
+      "description": "Verbessern Sie Ihr Lächeln mit Veneers, Zahnaufhellung und kosmetischen Eingriffen für ein perfektes Aussehen.",
+      "details": [
+        "Professionelle Zahnaufhellung",
+        "Porzellanveneers",
+        "Komposit-Restaurationen",
+        "Smile-Makeover",
+        "Zahnfleischkonturierung"
+      ]
+    },
+    "restoration": {
+      "title": "Zahnrestauration",
+      "description": "Restaurieren Sie beschädigte Zähne mit Kronen, Brücken und Füllungen unter Verwendung hochwertiger Materialien.",
+      "details": [
+        "Zahnfarbene Füllungen",
+        "Zahnkronen und Brücken",
+        "Inlays und Onlays",
+        "Zahnprothesen (Teil- und Vollprothesen)",
+        "Langlebige, dauerhafte Materialien"
+      ]
+    },
+    "cleaning": {
+      "title": "Professionelle Reinigung",
+      "description": "Regelmäßige Reinigung und präventive Pflege zur Erhaltung der Mundgesundheit und zur Vorbeugung von Karies.",
+      "details": [
+        "Routinemäßige Zahnreinigung",
+        "Tiefenreinigung (Scaling und Wurzelglättung)",
+        "Entfernung von Plaque und Zahnstein",
+        "Mundhygiene-Unterweisung",
+        "Kariesprophylaxe"
+      ]
+    },
+    "emergency": {
+      "title": "Zahnärztliche Notfallversorgung",
+      "description": "Sofortige Aufmerksamkeit für zahnärztliche Notfälle und Schmerzlinderung.",
+      "details": [
+        "Notfalltermine am selben Tag",
+        "Behandlung von Zahnschmerzen",
+        "Reparatur gebrochener oder rissiger Zähne",
+        "Ersatz verlorener Füllungen oder Kronen",
+        "Behandlung von Traumata und Verletzungen"
+      ]
+    },
+    "viewAll": "Alle Leistungen Anzeigen"
+  },
+  "about": {
+    "title": "Über Unsere Klinik",
+    "subtitle": "Wir bieten seit 2005 exzellente zahnärztliche Versorgung",
+    "description": "In der Zahnklinik Bahia sind wir bestrebt, hochwertige zahnärztliche Versorgung in einer komfortablen und einladenden Umgebung zu bieten. Unser erfahrenes Team von Zahnärzten verwendet die neueste Technologie und Techniken, um sicherzustellen, dass Sie die bestmögliche Behandlung erhalten.",
+    "mission": {
+      "title": "Unsere Mission",
+      "description": "Die Mundgesundheit unserer Patienten durch personalisierte Pflege, Aufklärung und präventive Maßnahmen zu verbessern."
+    },
+    "team": {
+      "title": "Lernen Sie Ihren Zahnarzt Kennen",
+      "description": "Unser Team erfahrener Zahnmediziner ist bestrebt, Ihnen die bestmögliche Versorgung zu bieten.",
+      "members": {
+        "dentist": {
+          "name": "Dra. Zani Solorio Salgado",
+          "role": "Leitende Zahnärztin",
+          "bio": "Dra. Zani Solorio Salgado spezialisiert sich auf kosmetische Zahnmedizin mit über 15 Jahren Erfahrung und sorgt für schöne Lächeln bei allen Patienten."
+        },
+        "hygienist1": {
+          "name": "David Montoya Mora",
+          "role": "Dentalhygieniker",
+          "bio": "David bietet umfassende Reinigung und präventive Pflege für jeden Patienten, wobei er Präzision mit einem sanften Ansatz und aufmerksamer Beachtung ihrer Bedürfnisse verbindet."
+        },
+        "hygienist2": {
+          "name": "Nerea Velez Coy",
+          "role": "Dentalhygienikerin",
+          "bio": "Nerea sorgt dafür, dass jeder Patient eine gründliche Reinigung und präventive Pflege erhält, mit sanfter Berührung und Liebe zum Detail."
+        }
+      }
+    },
+    "values": [
+      "Exzellenz in der zahnärztlichen Versorgung",
+      "Patientenkomfort und -zufriedenheit",
+      "Kontinuierliche Bildung und Verbesserung",
+      "Gemeinschaftliches Engagement"
+    ],
+    "stats": {
+      "experience": {
+        "value": "20+",
+        "label": "Jahre Erfahrung"
+      },
+      "patients": {
+        "value": "15k+",
+        "label": "Zufriedene Patienten"
+      },
+      "experts": {
+        "value": "3",
+        "label": "Zahnmedizinische Experten"
+      },
+      "rooms": {
+        "value": "1",
+        "label": "Behandlungsraum"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Was Unsere Patienten Sagen",
+    "items": [
+      {
+        "text": "Die beste zahnärztliche Erfahrung, die ich je hatte. Das Personal ist freundlich und die Zahnärzte sind äußerst geschickt und sanft.",
+        "author": "Maria Schmidt"
+      },
+      {
+        "text": "Ich hatte Angst vor Zahnärzten, bevor ich hierher kam. Jetzt freue ich mich tatsächlich auf meine Termine!",
+        "author": "Johannes Müller"
+      },
+      {
+        "text": "Hochmoderne Ausrüstung und ein fürsorgliches Team. Sehr empfehlenswert für alle zahnärztlichen Bedürfnisse.",
+        "author": "Sophie Wagner"
+      }
+    ]
+  },
+  "appointment": {
+    "title": "Termin Buchen",
+    "subtitle": "Planen Sie Ihren Besuch bei unseren Zahnspezialisten",
+    "form": {
+      "name": "Vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "date": "Bevorzugtes Datum",
+      "time": "Bevorzugte Zeit",
+      "service": "Leistungsart",
+      "message": "Zusätzliche Informationen",
+      "submit": "Anfrage Senden",
+      "success": "Ihre Terminanfrage wurde erfolgreich gesendet!",
+      "error": "Beim Senden Ihrer Anfrage ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
+  "footer": {
+    "hours": {
+      "title": "Öffnungszeiten",
+      "weekdays": "Montag - Freitag: 9:00 - 14:00, 16:00 - 20:00",
+      "saturday": "Samstag: Geschlossen",
+      "sunday": "Sonntag: Geschlossen"
+    },
+    "contact": {
+      "title": "Kontaktinformationen",
+      "address": "Av, Dr Meca, 34 Discovery Building, 1-1a, Puerto de Mazarrón, Murcia, 30860",
+      "phone": "Klinik: 968 59 50 16 | WhatsApp: +34 692248724",
+      "email": "clinicdentalbahia@gmail.com"
+    },
+    "social": {
+      "title": "Folgen Sie Uns",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    },
+    "copyright": "© 2025 Zahnklinik Bahia. Alle Rechte vorbehalten."
+  }
+}
